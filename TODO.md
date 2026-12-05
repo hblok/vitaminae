@@ -1,10 +1,6 @@
 # TODO
 
-## Onlinekurse (box added in docs/index.html, section "Die richtigen Kurse für dich.")
-Added as a copy of Standardkurse (feature list without "Raum inklusive", since it is online). Only the 60-min price is set: 50 CHF / Lek.
-Open, to be decided (nothing invented on the page meanwhile):
-- 90-min price?
-- package prices (10er/12er) and the "Spare X CHF" lines?
-- group size and meta line ("Gruppen · 3–6 Personen · online" is a guess)
-- levels/schedule: does it also belong in the "Neue Spanischkurse" schedule grid at the top?
-- tool/platform (Zoom, ...) and anything about recordings or materials
+## Online courses (docs/index.html, "Die richtigen Kurse für dich.")
+Done 2026-12-05: boxes "Online-Gruppenkurse" and "Online-Privatkurse"; "Privatkurse" renamed "Privatkurse vor Ort" (feature line "Unterricht vor Ort in Zürich").
+Prices (group: 60 = 50 / 10er 475; 90 = 68 / 12er 780. private: 60 = 85 / 10er 800; 90 = 115 / 10er 1'100) are proposals the user accepted, not yet pushed.
+Still open: does the online offer also belong in the "Neue Spanischkurse" schedule grid at the top; platform (Zoom, ...); the other courses (Standard, Konversation, Reise) do not say "vor Ort" yet.
